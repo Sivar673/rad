@@ -1,8 +1,12 @@
 # RAD (Risk Analysis Dashboard)
-
+> **Backend Lead & Primary Maintainer: _Rithish Sivakumar_**  
+> I designed and built the **FastAPI backend**, including:
+> - REST + **WebSocket** services (streaming market data, live P&L)
+> - **Snowflake** schema, queries, and connection lifecycle
+> - **Alpaca** market data integration (auth, subscribe, parsing, fan-out)
+> - Ingestion pipeline for **Excel → Positions** (validation, upserts)
+> - Config, CORS, rate limiting, input validation, and prod-ready settings  
 A real-time portfolio management and risk analysis platform built with React, FastAPI, and Snowflake.
-
-![RAD Dashboard](public/dashboard.png)
 
 ## 🚀 Quick Start
 
