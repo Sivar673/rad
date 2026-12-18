@@ -10,8 +10,6 @@
 
 A real-time portfolio management and risk analysis platform built with React, FastAPI, and Snowflake.
 
-![RAD Dashboard](public/dashboard.png)
-
 ## 🚀 Quick Start
 
 ```bash
